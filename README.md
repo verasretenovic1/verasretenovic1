@@ -35,3 +35,9 @@ My personal portfolio showcasing my web development projects and skills.
 ## 🎯 My Goal
 
 To continue growing as a developer and build beautiful, functional and meaningful web experiences.
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=verasretenovic1&show_icons=true&theme=default)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=verasretenovic1&layout=compact&theme=default)
