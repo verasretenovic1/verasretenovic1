@@ -1,4 +1,4 @@
-![Profile Background](./pozadina.jpg)
+
 # Hi, I'm Vera 👋
 
 ### Aspiring Front-End Developer
