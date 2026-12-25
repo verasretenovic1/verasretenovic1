@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Vera 👋
 
-<!--
-**verasretenovic1/verasretenovic1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Front-End Developer
 
-Here are some ideas to get you started:
+I'm passionate about creating elegant, modern and user-friendly websites. I enjoy learning new technologies and turning creative ideas into functional digital experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+
+### NOÉ — Luxury Skincare
+A luxury skincare e-commerce website built with React and JavaScript.
+
+- [Live Website](https://noe-beauty.vercel.app/)
+- [GitHub Repository](https://github.com/verasretenovic1/noe-beauty)
+
+### Personal Portfolio
+My personal portfolio showcasing my web development projects and skills.
+
+- [Live Website](https://vera-portfolio-hazel.vercel.app/)
+- [GitHub Repository](https://github.com/verasretenovic1/vera-portfolio)
+
+## 💻 Technologies
+
+- HTML
+- CSS
+- JavaScript
+- React
+- Vite
+- Framer Motion
+
+## 📚 Currently Learning
+
+- Java
+- SQL
+
+## 🎯 My Goal
+
+To continue growing as a developer and build beautiful, functional and meaningful web experiences.
